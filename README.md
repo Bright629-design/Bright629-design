@@ -31,11 +31,6 @@
  
   [SOIT Sugar Company](https://soit-sugar-company.vercel.app/) — Company website for a sugar business showcasing products, services, and company information with a modern, user-friendly.
 
-###  Airbnb Clone (Backend Documentation)
-- ER diagrams, DFDs, Use Case diagrams
-- REST APIs and database design
-- GitHub: *alx-airbnb-project-documentation*
-
  
 ##  Backend & System Knowledge
 - RESTful API design (Django REST, Express)
