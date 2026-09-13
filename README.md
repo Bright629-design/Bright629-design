@@ -56,7 +56,7 @@
 - Distributed & scalable systems
 - Automation & developer tooling
 - AI-assisted software development
-- GovTech & transparency solutions
+
   
 
 ##  GitHub Stats
