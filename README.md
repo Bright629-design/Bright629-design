@@ -12,7 +12,7 @@
 ---
 ## About Me
 - A Bachelors Degree in Software Engineering at Multimedia University of Kenya.
-- Full-stack developer working with Python, Django, JavaScript, SQL, Firebase, C, and C++
+- Full-stack developer working with Python, PHP, React, Django, JavaScript, SQL, Firebase, C, and C++
 - Deep interest in Operating Systems, Linux internals, and system optimization - including coursework in OS scheduling, semaphores, and distributed systems
 - Passionate about Cybersecurity, AI, Robotics, ML & backend-focused developer.  
 - Working on **scalable systems, APIs, and automation**
